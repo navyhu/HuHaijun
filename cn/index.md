@@ -2,7 +2,7 @@
 layout: cv
 title: 胡海军的个人简历
 ---
-<img src="{{ '/cn/Haijun.jpg' | relative_url }}" alt="胡海军" class="avatar">
+<div><img src="{{ '/cn/Haijun.jpg' | relative_url }}" alt="胡海军" class="avatar"></div>
 
 # 胡海军 (Haijun Hu)
 **首席软件架构师 | 搜索系统、云基础设施与 AI 平台**
