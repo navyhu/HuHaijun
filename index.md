@@ -10,7 +10,7 @@ Software developer, Architect, Project Owner, Team Leader.
 Architect in Strategy(MicroStrategy).
 
 ### Specialized in
-C++, Java, Spring, Elasticsearch, Opensearch, Database, Cloud(AWS, Azure, GCP), Container, Kubernetes, RAG, AI Agent, Vide Coding.
+C++, Java, Spring, Elasticsearch, Opensearch, Database, Cloud(AWS, Azure, GCP), Container, Kubernetes, RAG, AI Agent, Vibe Coding.
 
 ### Research interests
 Search, RAG, AI Agent, Cloud, Container.
@@ -26,7 +26,7 @@ __Architect Software Engineer__, MicroStrategy
 - Lead the team to maintain and develop new features for Cloud container management platform call MCE(MicroStrategy Container Environment), which manages thousands of customer container environments, including create, delete, **backup**, **restore**, refresh, update, **disaster recovery** of the environments.
 - Lead the effort of **cost saving** on Cloud(AWS, GCP, Azure), corporate with cross teams on log reducing, storage retention, autoscaling, optimization of each container service, help to save **millions of dollars** per year.
 - Lead the effort of migrating customers to Cloud container environments, work with support to discuss on the concerns and problems with customers on the **container migration**, cooperate with the team and support to remove blockers of the migration by figuring out workarounds or implementing new features.
-- Lead and work with teammates to develop services with **vide coding** to facilitate daily work: system to monitor and manage multi-tenant search service, system to deploy environment and trigger automation, system to monitor and analyze the cost on Cloud, system to monitor and manage the container migration cases.
+- Lead and work with teammates to develop services with **vibe coding** to facilitate daily work: system to monitor and manage multi-tenant search service, system to deploy environment and trigger automation, system to monitor and analyze the cost on Cloud, system to monitor and manage the container migration cases.
 
 `2016 - 2022`
 __(Senior,Principal)Software Engineer__, MicroStrategy
