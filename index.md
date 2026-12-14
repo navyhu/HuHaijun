@@ -3,6 +3,7 @@ layout: cv
 title: Haijun Hu's CV
 ---
 # Haijun Hu
+
 Software developer, Architect, Project Owner, Team Leader.
 
 ## Currently
@@ -14,12 +15,42 @@ C++, Java, Spring, Elasticsearch, Opensearch, Database, Cloud(AWS, Azure, GCP), 
 ### Research interests
 Search, RAG, AI Agent, Cloud, Container.
 
-## Education
-`2004 - 2008 Bachelor Degree`
-__Nankai University, Tianjing, China.__
+## Work Experience
+`2022 - 2026`
+__Architect Software Engineer__, MicroStrategy
+- Design and lead the team to implement a new search service using Elasticsearch to provide search functionalities for the whole product.
+- Design and lead the team to implement multi-tenant search service by using multiple Elasticsearch instances to provide search functionalities for multiple environments.
+- Participate in the containerization of services of the whole product, help to migrate the product to Cloud(AWS, GCP, Azure), deploy the environment with Kubernetes(k8s).
+- Lead the team to maintain and develop new features for Cloud container management platform call MCE(MicroStrategy Container Environment), which manages thousands of customer container environments, including create, delete, backup, restore, refresh, update, disaster recovery of the environments.
+- Lead the effort of cost saving on Cloud(AWS, GCP, Azure), corporate with cross teams on log reducing, storage retention, autoscaling, optimization of each container service, help to save millions of dollars per year.
+- Lead the effort of migrating customer environments to Cloud container, work with support to discuss on the concerns and problems with customers on the migration, cooperate with the team and support to remove blockers of the migration by figuring out workarounds or implementing new features.
 
-`2008 - 2011 Master Degree`
-__Nankai University, Tianjing, China.__
+`2016 - 2022`
+__(Senior,Principal)Software Engineer__, MicroStrategy
+- Work on the issue fixing, new feature design and implementation of Metadata, Object model, Object context, User Management, LDAP, Search, Telemetry, License components in Business Intelligence Server.
+- Cooperate with cross teams on the new feature plan, design, review, test and release.
+- Lead engineers to work on the performance and stability improvement of our owned components by fixing performance/crash issues and refining existing architecture, almost eliminate regression issue.
+- Guide and lead quality and software engineers to improve the code coverage by adding more automations and unit tests.
+
+`2014 - 2016`
+__Project Owner__, MicroStrategy
+- Lead the team to ensure the quality of existing features and new features related to Metadata, Object model, Object context, User management in Business Intelligence Server.
+- Cooperate with cross teams on new feature plan, design, test and release.
+- Guide the team members to improve the automation coverage.
+
+`2011 - 2014`
+__(Senior,Principal)Software Engineer in Test__, MicroStrategy
+- Focus on the testing of MetadataServer(Database), ObjectServer(Object model) in the Business Intelligence Server, ensure the quality of the features.
+- Collaborate with other teams to design test cases, add automations.
+- Implement tools to facilitate issue reproducing and investigating.
+- Guide and lead new hires on feature testing, automation, help them grow quickly in the role.
+
+## Education
+`2008 - 2011`
+__Master. Nankai University, Tianjing, China.__
+
+`2004 - 2008`
+__Bachelor. Nankai University, Tianjing, China.__
 
 ## Awards
 `2007`
@@ -27,24 +58,5 @@ National Inspirational Scholarship. China.
 
 `2011 - 2026`
 Many times of 'Employee of the Month', 'Employee of the Quarter'. MicroStrategy.
-
-## Occupation
-`2011 - 2015`
-__Software Engineer in Test__, MicroStrategy
-
-`2015 - 2016`
-__Project Owner__, MicroStrategy
-
-`2016 - 2017`
-__Software Engineer__, MicroStrategy
-
-`2017 - 2018`
-__Senior Software Engineer__, MicroStrategy
-
-`2018 - 2020`
-__Principal Software Engineer__, MicroStrategy
-
-`2022 - 2026`
-__Architect Software Engineer__, MicroStrategy
 
 <!-- ### Last updated: Dec 2026 -->
