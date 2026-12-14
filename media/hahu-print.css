@@ -109,3 +109,15 @@ strong, b {
 .no-print, nav, footer {
   display: none !important;
 }
+
+/* PDF 打印端头像样式 */
+.avatar {
+  float: right;
+  width: 72px;
+  height: 72px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 1pt solid var(--border-color);
+  margin-left: 16px;
+  margin-bottom: 6px;
+}
