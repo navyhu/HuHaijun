@@ -53,7 +53,6 @@ h1 + p {
   margin-bottom: 24px;
   padding-bottom: 16px;
   border-bottom: 2px solid var(--primary-color);
-  overflow: hidden; /* 只加这一行，横线遇到照片会自动停住 */
 }
 
 h2 {
