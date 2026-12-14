@@ -117,6 +117,7 @@ strong, b {
   object-fit: cover;         /* 自动裁剪居中，防止照片变形 */
   border-radius: 50%;        /* 改为 8px 则为圆角矩形，50% 为正圆形 */
   border: 2px solid var(--border-color);
+  margin-top: -24px;
   margin-left: 20px;
   margin-bottom: 8px;
 }
