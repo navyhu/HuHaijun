@@ -3,63 +3,55 @@ layout: cv
 title: Haijun Hu's CV
 ---
 # Haijun Hu
+**Software Architect | Search, Cloud Infrastructure & AI Systems**
 
-Software developer, Architect, Project Owner, Team Leader.
+## Summary
+Results-driven Software Architect and Engineering Leader with 15 years of experience scaling enterprise Business Intelligence, distributed search platforms, and multi-cloud Kubernetes infrastructure. Proven track record of leading engineering teams, driving multi-million-dollar cloud cost optimizations, and pioneering AI Agents and RAG architectures to accelerate product capabilities and developer velocity.
 
-## Currently
-Architect in Strategy(MicroStrategy).
-
-### Specialized in
-C++, Java, Spring, Elasticsearch, Opensearch, Database, Cloud(AWS, Azure, GCP), Container, Kubernetes, RAG, AI Agent, Vibe Coding.
-
-### Research interests
-Search, RAG, AI Agent, Cloud, Container.
+## Core Competencies
+* **Languages & Frameworks:** C++, Java, Spring Boot, Python
+* **Search & AI:** Elasticsearch, OpenSearch, RAG (Retrieval-Augmented Generation), AI Agents, Agentic Workflows
+* **Cloud & Infrastructure:** AWS, Azure, GCP, Kubernetes (K8s), Docker, Multi-Tenant Architecture, Disaster Recovery
+* **Data & Core Systems:** Relational Databases, Metadata Modeling, Security/LDAP, Telemetry
 
 ## Work Experience
+
 `2022 - 2026`
-__Architect Software Engineer__, MicroStrategy
-- Design and lead the team(6 engineers) to implement a new **search service** using **Elasticsearch** to provide search functionalities for the whole product.
-- Design and lead the team to implement **multi-tenant search service** by using multiple Elasticsearch instances to provide search functionalities for multiple environments.
-- Design and lead the teams to cooperate with cross teams on **AI agent** features by providing **RA**G, search functionalities support.
-- Lead and work with teammates to develop our **AI Agents** to assist daily work: auto review PRs, auto check and fix CVE(security) issues, discuss feature requirements, auto generate design and implement based on the requirements.
-- Participate in the containerization of services of the whole product, help to migrate the product to **Cloud**(AWS, GCP, Azure), deploy the environment with **Kubernetes(k8s)**.
-- Lead the team to maintain and develop new features for Cloud container management platform call MCE(MicroStrategy Container Environment), which manages thousands of customer container environments, including create, delete, **backup**, **restore**, refresh, update, **disaster recovery** of the environments.
-- Lead the effort of **cost saving** on Cloud(AWS, GCP, Azure), corporate with cross teams on log reducing, storage retention, autoscaling, optimization of each container service, help to save **millions of dollars** per year.
-- Lead the effort of migrating customers to Cloud container environments, work with support to discuss on the concerns and problems with customers on the **container migration**, cooperate with the team and support to remove blockers of the migration by figuring out workarounds or implementing new features.
-- Lead and work with teammates to develop services with **vibe coding** to facilitate daily work: system to monitor and manage multi-tenant search service, system to deploy environment and trigger automation, system to monitor and analyze the cost on Cloud, system to monitor and manage the container migration cases.
+**Software Architect**, MicroStrategy (Strategy)
+* **Enterprise & Multi-Tenant Search:** Architected and led a 6-person engineering team to build a centralized, multi-tenant search service using Elasticsearch, powering enterprise-wide search across multiple isolated cloud environments.
+* **AI & RAG Integration:** Partnered with cross-functional teams to design and deliver RAG and semantic search capabilities powering customer-facing AI Agent features.
+* **Internal AI Engineering Agents:** Spearheaded the development of internal AI Agents to automate PR reviews, detect and remediate security vulnerabilities (CVEs), and generate technical designs and code from product requirements.
+* **Cloud Container Platform (MCE):** Led feature development and lifecycle management for MicroStrategy Container Environment (MCE), orchestrating thousands of customer Kubernetes environments (provisioning, backup/restore, upgrades, and disaster recovery).
+* **Multi-Cloud Cost Optimization:** Drove a cross-team FinOps initiative across AWS, Azure, and GCP—optimizing log ingestion, storage retention, and container autoscaling—saving **millions of dollars annually**.
+* **Enterprise Cloud Migration:** Led customer migration initiatives to containerized cloud environments, collaborating with support and customers to resolve architectural blockers and build migration tooling.
+* **AI-Assisted Internal Tooling:** Leveraged AI-assisted development workflows to rapidly build internal platforms for multi-tenant search monitoring, automated environment deployment, cloud cost analytics, and migration tracking.
 
 `2016 - 2022`
-__(Senior,Principal)Software Engineer__, MicroStrategy
-- Work on the issue fixing, new feature design and implementation of Metadata(**Database**), Object model, Object context, User Management, **Security**, LDAP, **Search**, **Telemetry**, **License** components in Business Intelligence Server.
-- Cooperate with cross teams on the new feature plan, design, review, test and release.
-- Lead engineers to work on the **performance** and **stability** improvement of our owned components by fixing performance/crash issues and refining existing architecture, almost eliminate regression issue.
-- Guide and lead quality and software engineers to improve the code coverage by adding more automations and unit tests.
+**Principal / Senior Software Engineer**, MicroStrategy
+* **Core BI Server Architecture:** Designed, implemented, and maintained core Intelligence Server components, including Metadata (Database), Object Model, User Management, Security/LDAP, Search, Telemetry, and Licensing.
+* **Performance & Reliability:** Led engineering initiatives to resolve critical memory leaks, crashes, and performance bottlenecks, refactoring legacy modules and near-eliminating regressions.
+* **Engineering Quality:** Championed automated testing and unit test coverage across teams, significantly improving release stability.
 
 `2014 - 2016`
-__Project Owner__, MicroStrategy
-- Lead the team to ensure the **quality** of existing features and new features related to Metadata, Object model, Object context, User management in Business Intelligence Server.
-- Cooperate with **cross teams** on new feature plan, design, test and release.
-- Guide the team members to improve the automation coverage.
+**Project Owner**, MicroStrategy
+* **Product Delivery:** Directed cross-functional planning, design, testing, and release cycles for core Business Intelligence Server features (Metadata, Object Model, and User Management).
+* **Quality & Automation:** Guided engineering and QA teams to expand automated test coverage and enforce strict release quality gates.
 
 `2011 - 2014`
-__(Senior,Principal)Software Engineer in Test__, MicroStrategy
-- Focus on the testing of MetadataServer(Database), ObjectServer(Object model) in the Business Intelligence Server, ensure the quality of the features.
-- Collaborate with other teams to design test cases, add automations.
-- Implement tools to facilitate issue reproducing and investigating.
-- Guide and lead new hires on feature testing, **automation**, help them grow quickly in the role.
+**Principal / Senior Software Engineer in Test**, MicroStrategy
+* **Test Architecture & Tooling:** Designed comprehensive test suites and built custom diagnostic tools to accelerate issue reproduction and root-cause analysis for Metadata and Object Servers.
+* **Mentorship:** Onboarded and mentored new hires in test automation and system architecture.
 
 ## Education
+
 `2008 - 2011`
-__Master in Computer Science. Nankai University, Tianjing, China.__
+**M.S. in Computer Science**, Nankai University, Tianjin, China
 
 `2004 - 2008`
-__Bachelor in Information Security. Nankai University, Tianjing, China.__
+**B.S. in Information Security**, Nankai University, Tianjin, China
 
-## Awards
-`2007`
-National Inspirational Scholarship. China.
-
-`2011 - 2026`
-Many times of 'Employee of the Month', 'Employee of the Quarter'. MicroStrategy.
+## Honors & Awards
+* **Multiple-Time Recipient, Employee of the Month & Employee of the Quarter**, MicroStrategy (`2011 - 2026`)
+* **National Inspirational Scholarship**, China (`2007`)
 
 <!-- ### Last updated: Dec 2026 -->
