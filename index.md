@@ -12,7 +12,7 @@ Results-driven Software Architect and Engineering Leader with 15 years of experi
 * **Languages & Frameworks:** C++, Java, Spring Boot, Python
 * **Search & AI:** Elasticsearch, OpenSearch, RAG (Retrieval-Augmented Generation), AI Agents, Agentic Workflows
 * **Cloud & Infrastructure:** AWS, Azure, GCP, Kubernetes (K8s), Docker, Multi-Tenant Architecture, Disaster Recovery
-* **Data & Core Systems:** Relational Databases, Metadata Modeling, Security/LDAP, Telemetry
+* **Data & Core Systems:** Relational Databases, Metadata Modeling, Security/LDAP/OAuth, Telemetry
 
 ## Work Experience
 
@@ -28,7 +28,7 @@ Results-driven Software Architect and Engineering Leader with 15 years of experi
 
 `2016 - 2022`
 **Principal / Senior Software Engineer**, MicroStrategy
-* **Core BI Server Architecture:** Designed, implemented, and maintained core Intelligence Server components, including Metadata (Database), Object Model, User Management, Security/LDAP, Search, Telemetry, and Licensing.
+* **Core BI Server Architecture:** Designed, implemented, and maintained core Intelligence Server components, including Metadata (Database), Object Model, User Management, Security/LDAP/OAuth, Search, Telemetry, and Licensing.
 * **Performance & Reliability:** Led engineering initiatives to resolve critical memory leaks, crashes, and performance bottlenecks, refactoring legacy modules and near-eliminating regressions.
 * **Engineering Quality:** Championed automated testing and unit test coverage across teams, significantly improving release stability.
 
