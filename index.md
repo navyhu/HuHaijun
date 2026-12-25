@@ -15,7 +15,7 @@ Software architect with 15 years in enterprise business intelligence (BI), spann
 * **Security & Identity** · User and access management, LDAP authentication, OAuth authorization
 * **Search** · Elasticsearch, OpenSearch, semantic search, vector search, hybrid retrieval
 * **AI Agents & Agentic Workflows** · Retrieval-augmented generation (RAG), embedding model selection and deployment, contextual recommendations, AI-assisted development
-* **Cloud** · Kubernetes, Docker, AWS, Azure, Google Cloud, multi-tenant architecture, disaster recovery
+* **Cloud** · Kubernetes, Docker, AWS, Azure, GCP, multi-tenant architecture, disaster recovery
 
 ## Experience
 
@@ -24,7 +24,7 @@ Software architect with 15 years in enterprise business intelligence (BI), spann
 * **Search service** · Led the team that delivered the first Java search service in three months. Built a common REST API with Spring Boot and an adapter layer that let applications switch between Elasticsearch and OpenSearch without code changes.
 * **Multi-tenant search** · Distributed groups of customer environments across Elasticsearch instances so tenants could share resources within each isolated cloud deployment. Worked with the platform team to automate deployments and upgrades on AWS. The shared service **saved $500,000 annually**.
 * **Customer-facing AI agents and RAG** · Partnered with the AI team to evaluate and deploy an embedding model, build a vector generation pipeline and combine semantic and keyword search. Tuned indexing and query performance so agents could retrieve metadata and warehouse data based on questions and session context to generate reports and recommend relevant information.
-* **Cloud costs** · Led a cross-team effort that **saved millions of dollars annually** across AWS, Azure and Google Cloud. Used an internal cost analysis tool to identify unusual spending by component, then reduced log ingestion, revised storage lifecycle policies and tuned container autoscaling.
+* **Cloud costs** · Led a cross-team effort that **saved millions of dollars annually** across AWS, Azure and GCP. Used an internal cost analysis tool to identify unusual spending by component, then reduced log ingestion, revised storage lifecycle policies and tuned container autoscaling.
 * **Kubernetes and migration** · Automated provisioning, backup, restore, upgrades and disaster recovery for thousands of customer Kubernetes environments. Built migration tools and worked with enterprise customers and support engineers to resolve architecture compatibility issues and track rollouts.
 * **Internal AI agents** · Led development of agentic workflows that automate pull request reviews, detect and remediate known vulnerabilities (CVEs), and generate technical designs and code from product requirements.
 * **AI-assisted development and operations** · Used AI coding tools to build internal platforms for multi-tenant search monitoring, automated deployment and test execution, multi-cloud cost analysis and customer migration tracking. Used AI to trace unusual cloud spending to individual components.
